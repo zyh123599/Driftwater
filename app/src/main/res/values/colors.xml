@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette taken from the web prototype's art direction. -->
+    <color name="forest_deep">#242F28</color>
+    <color name="forest">#2F4034</color>
+    <color name="paper">#EFE3CD</color>
+    <color name="terra">#B0562F</color>
+    <color name="ink">#2C2822</color>
+</resources>
